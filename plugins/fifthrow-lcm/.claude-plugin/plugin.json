@@ -1,6 +1,6 @@
 {
   "name": "fifthrow-lcm",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reusable business research Apps, company evidence, public Answers and automations.",
   "author": {
     "name": "FifthRow",
@@ -11,6 +11,6 @@
   "license": "MIT",
   "repository": "https://github.com/fifthrow-inc/lcm",
   "displayName": "FifthRow: Agentic Consulting",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.fifthrow.com/privacy-policy"
 }

@@ -9,7 +9,7 @@
   "homepage": "https://www.fifthrow.com",
   "license": "MIT",
   "repository": "https://github.com/fifthrow-inc/lcm",
-  "logo": "./logo.png",
+  "logo": "./.claude-plugin/icon.png",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }
